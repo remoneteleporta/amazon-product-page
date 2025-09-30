@@ -13,13 +13,14 @@ body {
 }
 
 .breadcrumb{
-    padding: 0 0.5rem;
+    padding: 0;
 }
 
 .breadcrumb ul{
     display: flex;
     flex-wrap: wrap;
     list-style: none;
+    padding: 0;
 }
 
 .breadcrumb a,li{
